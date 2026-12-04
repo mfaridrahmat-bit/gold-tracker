@@ -1,0 +1,33 @@
+date,spot_999,spot_916,kijang_sell_g,kijang_buy_g,retail_999_sell,retail_999_buy,retail_916_sell,retail_916_buy,note
+2026-10-22,,,573.56,,580.28,537.84,558.00,481.00,runcit: purata 5 sumber (log lama)
+2026-10-24,,,,,565.23,528.17,542.00,471.00,runcit: purata 2 sumber (log lama)
+2026-10-25,,,,,569.33,517.00,541.00,470.00,runcit: purata 3 sumber (log lama)
+2026-10-26,,,,,569.00,517.00,541.00,470.00,runcit: purata 2 sumber (log lama)
+2026-10-27,,,559.04,,565.52,528.38,544.00,473.00,runcit: purata 2 sumber (log lama)
+2026-10-28,,,567.36,,532.73,525.63,,,runcit: purata 1 sumber (log lama)
+2026-10-29,,,562.96,,568.48,531.33,546.00,475.00,runcit: purata 3 sumber (log lama)
+2026-10-31,,,,,551.00,501.00,524.00,455.00,runcit: purata 1 sumber (log lama)
+2026-11-01,,,,,548.00,498.00,521.00,453.00,runcit: purata 1 sumber (log lama)
+2026-11-02,,,,,553.00,,,,runcit: purata 2 sumber (log lama)
+2026-11-03,,,548.75,,561.00,510.00,533.00,463.00,runcit: purata 3 sumber (log lama)
+2026-11-04,,,,,559.00,508.00,532.00,462.00,runcit: purata 1 sumber (log lama)
+2026-11-06,,,,,573.00,521.00,545.00,474.00,runcit: purata 1 sumber (log lama)
+2026-11-07,,,,,573.00,521.00,545.00,474.00,runcit: purata 1 sumber (log lama)
+2026-11-08,,,,,576.00,,,,runcit: purata 1 sumber (log lama)
+2026-11-16,507.68,465.39,,,553.00,503.00,526.00,457.00,spot: meltvalue.com/my; 916 dikira daripada 999 (x0.9167); runcit: purata 1 sumber (log lama)
+2026-11-17,506.59,464.39,539.36,,550.00,500.00,523.00,,spot: meltvalue.com/my; runcit: purata 1 sumber (log lama)
+2026-11-18,492.99,451.92,,,,,,,spot: meltvalue.com/my
+2026-11-19,479.36,439.43,,,,,,,spot: meltvalue.com/my
+2026-11-20,467.92,428.94,,,,,,,spot: meltvalue.com/my
+2026-11-23,481.84,441.70,,,,,,,spot: meltvalue.com/my
+2026-11-24,470.57,431.37,510.68,490.33,,,,,spot: meltvalue.com/my; Kijang: BNM (log lama)
+2026-11-25,475.41,435.81,,,,,,,spot: meltvalue.com/my
+2026-11-26,472.00,432.68,,,,,,,spot: meltvalue.com/my
+2026-11-27,484.17,443.84,,,,,,,spot: meltvalue.com/my
+2026-11-28,484.24,443.90,,,,,,,"spot: meltvalue.com/my; Sabtu, pasaran tutup"
+2026-11-29,484.26,443.92,,,,,,,"spot: meltvalue.com/my; Ahad, harga 29 Nov 9:06 pagi"
+2026-11-30,485.47,445.03,,,,,,,spot: meltvalue.com/my
+2026-12-01,485.47,445.03,,,,,,,spot: meltvalue.com/my; Laman belum dikemas kini (harga 30 Nov)
+2026-12-02,479.95,439.97,,,,,,,spot: meltvalue.com/my; Harga laman 1 Dis 11:06 pagi
+2026-12-03,477.95,438.14,,,533.00,485.00,507.00,441.00,"spot: meltvalue.com/my; Harga laman 2 Dis 11:11 pagi; runcit: purata 1 sumber (log lama), asas tidak pasti"
+2026-12-04,491.94,450.97,,,,,,,spot: meltvalue.com/my; Harga laman 3 Dis 2:28 ptg

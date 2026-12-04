@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Harga Emas Malaysia</title>
+  <meta name="description" content="Harga emas Malaysia harian: spot 999/916, Kijang Emas BNM, trend.">
+  <meta name="theme-color" content="#14110a">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 22h20l-3-8H9z' fill='%23d4a017'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wrap">
+    <header class="top">
+      <div>
+        <h1>Harga Emas Malaysia</h1>
+        <p class="muted" id="updated">Memuatkan data…</p>
+      </div>
+    </header>
+
+    <div class="controls" role="toolbar" aria-label="Penapis">
+      <div class="seg" id="puritySeg" role="radiogroup" aria-label="Ketulenan">
+        <button role="radio" data-v="999" aria-checked="true">999</button>
+        <button role="radio" data-v="916" aria-checked="false">916</button>
+      </div>
+      <div class="seg" id="rangeSeg" role="radiogroup" aria-label="Tempoh">
+        <button role="radio" data-v="30" aria-checked="false">1B</button>
+        <button role="radio" data-v="90" aria-checked="true">3B</button>
+        <button role="radio" data-v="180" aria-checked="false">6B</button>
+        <button role="radio" data-v="365" aria-checked="false">1T</button>
+        <button role="radio" data-v="0" aria-checked="false">Semua</button>
+      </div>
+    </div>
+
+    <section class="tiles" id="tiles" aria-live="polite"></section>
+
+    <section class="card">
+      <div class="card-head">
+        <h2 id="chartTitle">Harga per gram (RM)</h2>
+        <div class="legend" id="legend"></div>
+      </div>
+      <div class="chart" id="chart"></div>
+      <p class="muted small" id="trendNote"></p>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <h2>Rekod harian</h2>
+        <button class="link" id="toggleAll" type="button">Tunjuk semua</button>
+      </div>
+      <div class="table-wrap">
+        <table id="table">
+          <thead></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer class="muted small">
+      <p><strong>Spot</strong>: harga pasaran tanpa premium, dari meltvalue.com/my. <strong>Kijang Emas</strong>: harga jual/beli rasmi BNM (1 oz ÷ 31.1035). <strong>Runcit</strong>: purata kedai emas dari log lama (22 Okt hingga 3 Dis 2026), tidak dikemas kini lagi.</p>
+      <p>Dikemas kini automatik setiap hari bekerja. Bukan nasihat kewangan.</p>
+    </footer>
+  </main>
+  <div class="tip" id="tip" role="status" hidden></div>
+  <script src="app.js"></script>
+</body>
+</html>
